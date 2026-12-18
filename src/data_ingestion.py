@@ -93,11 +93,6 @@ else:
     print("Missing AMFI codes:", len(missing_codes))
 
 
-    sip = datasets["04_monthly_sip_inflows"]
-
-print("\nMonthly SIP Missing Values:")
-print(sip.isnull().sum())
-
 sip = datasets["04_monthly_sip_inflows"]
 
 print("\nMonthly SIP Missing Values:")
