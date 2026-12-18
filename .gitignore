@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+.venv-win/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Internship datasets
+data/raw/
+data/processed/
+
+# Environment secrets
+.env
+
+# Local inspection output
+reports/initial_inspection.txt
